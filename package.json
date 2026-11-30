@@ -1,0 +1,20 @@
+{
+  "name": "travel-itinerary-planner",
+  "version": "1.0.0",
+  "description": "Travel Itinerary Planner – Shared Trips & Budget Tracking",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "npm --prefix server run dev",
+    "client": "npm --prefix client run dev",
+    "install:all": "npm install && npm --prefix server install && npm --prefix client install",
+    "build": "npm --prefix client run build",
+    "start": "npm --prefix server start",
+    "test:api": "node server/scripts/testApi.js"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  },
+  "keywords": ["travel", "itinerary", "planner", "budget", "collaboration", "leaflet", "express", "react"],
+  "author": "",
+  "license": "MIT"
+}
