@@ -11,7 +11,7 @@ A modern, full-stack, responsive web application for creating trips, planning da
 
 ---
 
-## Table of Contents
+## Table of Contents:-
 
 - [Key Features](#key-features)
 - [Architecture & Tech Stack](#architecture--tech-stack)
